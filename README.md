@@ -10,12 +10,10 @@ Desktop app (Python)  --USB serial, 115200 baud-->  Arduino Nano  -->  WS2812B s
 
 ## Files
 
-The two files have no extension, and their names are a little misleading:
-
-| File | What it actually is |
+| File | What it is |
 |---|---|
-| `pyserial desktop app` | **Arduino sketch** (C++/FastLED) for the Nano. Save it as `monitor_light.ino` to open it in the Arduino IDE. |
-| `Python desktop app` | **Python desktop app** (Tkinter + ttkbootstrap). Save it as `monitor_light.py` to run it. |
+| `monitor_light_firmware/monitor_light_firmware.ino` | Arduino sketch (C++/FastLED) for the Nano. Open the folder in the Arduino IDE. |
+| `monitor_light.py` | Python desktop app (Tkinter + ttkbootstrap) |
 
 ## Hardware
 
